@@ -38,6 +38,8 @@ The following lists all directly available variables fetched from Open-AudIT.
 
 `https://<server>/open-audit/index.php/fields`
 
+#### Regular
+
 You can add as many custom fields you like and as soon as you configure them in `oa_fieldsTranslate` and add values at a device they will appear as a host variable. These have the [highest precedence](Variable-inheritance) and can be overwritten only by extra-vars set on the CLI call directly.
 
 Usually (and this is the recommended approach) you will create a custom field in Open-AudIT and then do the `<variable-name>: id` mapping in your local `hosts.openaudit.yml` config file:
@@ -51,10 +53,16 @@ oa_fieldsTranslate:
 
 Means: you have created 3 custom fields in Open-AudIT (named it somehow - the _name_ there does NOT matter) and you got the ids 7, 13 and 21 from Open-AudIT (`Manage -> Fields -> field details -> field: ID`). Then you added them to your local `hosts.openaudit.yml` config file to the `oa_fieldsTranslate` dictionary. Now you can open your device(s) and set the values you like for every of these custom fields and they will automagically appear in the inventory as host variables! That's it.
 
-But sometimes you might need/want to have just 1 single field which holds all your variables in once. Here comes a special variable into play: `free_form_vars`:
+Note:
+
+You might noticed it already that all predefined variable names are prefixed with `cmdb_`. While it is recommended to prefix all your variable names with `cmdb_` it is actually not required. It is more meant as an indicator where that specific variable is coming from.
+
+#### Special / Magic
+
+But sometimes you might need/want to have just 1 single field which holds all your variables in once. Here comes a special "magic" variable into play: `free_form_vars`:
 
 |Variable Name|Meaning|Example value|
 |--|--|--|
-|`free_form_vars`|A special field which you need to create once. It can hold all `key=value` pairs you like in 1 line.<br/>Must be added to `oa_fieldsTranslate` once created.|`foo=bar;cow=moo;and=so_on`|
+|`free_form_vars`|A magic custom field which you need to create once. It can hold all `key=value` pairs you like in 1 line.<br/>Must be added to `oa_fieldsTranslate` once created.|`foo=bar;cow=moo;and=so_on`|
 
-`free_form_vars` is a very special one. You should better avoid using it as it can become messy when it grows etc but its here if you really need it ;)
+`free_form_vars` is a very special one. You might better avoid using it as it can become messy when it grows but well, it's here if you need it ;)
