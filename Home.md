@@ -1,4 +1,4 @@
 # Index
 
-* [Variables]()
+* [Variables](Variables)
 * [Variable inheritance](Variable-inheritance)
