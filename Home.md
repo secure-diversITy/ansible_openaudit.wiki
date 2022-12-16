@@ -1,3 +1,3 @@
 # Index
 
-* [Variable inheritance](inheritance)
+* [Variable inheritance](Variable-inheritance)
