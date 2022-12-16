@@ -1,21 +1,21 @@
 # About
 
-The following lists all directly available variables fetched from Open-AudIT.
-
 ## Requirements
 
-This inventory plugin creates hosts by the `cmdb_fqdn`. **So this field must be set for every device in Open-AudIT.**
+This inventory plugin creates hosts and all stuff around (group mappings, variables) based on `cmdb_fqdn`. 
+
+**So this field (`Manage -> Devices -> Device details -> field: FQDN`) must be set for every device in Open-AudIT.**
 
 ## Variables
 
-An up2date list of all devices variables fetched can be found [here](TBD) always
+The following lists all directly available variables fetched from Open-AudIT.
 
 ### Device
 
 |Variable Name|Meaning|Example value|
 |--|--|--|
 |`cmdb_oa_id`|Unique device id (`Manage -> Devices -> Device details -> digit from URL`)|`213`|
-|`cmdb_fqdn`|The FQDN of that device (`Manage -> Devices -> Device details -> field: FQDN`).<br/>Used by the inventory plugin to create hosts entries so it must exist in your Open-AudIT device config|`myhost.somewhere.com`|
+|`cmdb_fqdn`|The FQDN of that device (`Manage -> Devices -> Device details -> field: FQDN`).<br/>Used by the inventory plugin to create hosts entries so it must exist in your Open-AudIT device config. <br/>Becomes `ansible_host` if not overwritten by e.g. `compose` or a custom field|`myhost.somewhere.com`|
 |`cmdb_org`|Organisation Name (`Manage -> Orgs`) that device belongs to|`My awesome company`|
 |`cmdb_org_id`|Organisation unique ID (`Manage -> Orgs -> Org details -> field: ID`) that device belongs to|`11`|
 |`cmdb_location_id`|The unique location id (`Manage -> Locations -> Location details -> field: ID`) that device belongs to|`3`|
