@@ -63,6 +63,6 @@ But sometimes you might need/want to have just 1 single field which holds all yo
 
 |Variable Name|Meaning|Example value|
 |--|--|--|
-|`free_form_vars`|A magic custom field which you need to create once. It can hold all `key=value` pairs you like in 1 line.<br/>Must be added to `oa_fieldsTranslate` once created.|`foo=bar;cow=moo;and=so_on`|
+|`free_form_vars`|A magic custom field which you need to create once. It can hold all `key=value` pairs (semicolon separated) you like in 1 line.<br/>Must be added to `oa_fieldsTranslate` once created.|`foo=bar;cow=moo;and=so_on`|
 
 `free_form_vars` is a very special one. You might better avoid using it as it can become messy when it grows but well, it's here if you need it ;)
