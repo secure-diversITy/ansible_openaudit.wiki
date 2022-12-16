@@ -1,0 +1,3 @@
+# Index
+
+* [Variable inheritance](inheritance)
