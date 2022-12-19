@@ -10,7 +10,7 @@ If you want to install in a **different** collections path (must be enabled in y
 
 ### Uninstall
 
-1. `rm -rf <collection-path>/ansible_collections/sedi/openaudit/`
+1. `rm -rf <collection-path>/ansible_collections/sedi/openaudit/` <br/>(e.g. on linux `<collection-path>` is `~/.ansible/collections`). <br/>If you specified a non-standard path in the installation step choose that path, obviously.
 1. remove `sedi.openaudit.inventory` from the `[inventory]` stanza of your ansible.cfg
 
 ### Upgrade
