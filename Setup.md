@@ -1,4 +1,4 @@
-## Setup
+## Module configuration
 
 It is recommended to encrypt your credentials for accessing the Open-AudIT API. <br/>
 Due to the nature of how Ansible works this can be done inline only (i.e. not a full encrypted vault file).
