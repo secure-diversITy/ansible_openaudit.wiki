@@ -4,13 +4,14 @@
 
 ### Uninstall
 
-`rm -rf <collection-path>/ansible_collections/sedi/openaudit/`
+1. `rm -rf <collection-path>/ansible_collections/sedi/openaudit/`
+1. remove `sedi.openaudit.inventory` from the `[inventory]` stanza of your ansible.cfg
 
 ### Upgrade
 
 Follow the above steps to upgrade:
 
-1. Uninstall
+1. Uninstall _(but skip step-2, i.e skip the ansible.cfg removal)_
 2. Install
 
 ## Module configuration
