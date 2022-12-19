@@ -1,5 +1,11 @@
 ## Install
 
+For installing into your **default** ansible collections path:
+
+`ansible-galaxy collection install git+https://github.com/secure-diversITy/ansible_openaudit`
+
+If you want to install in a **different** collections path (must be enabled in your ansible.cfg):
+
 `ansible-galaxy collection install git+https://github.com/secure-diversITy/ansible_openaudit [-p <collection-path>]`
 
 ### Uninstall
