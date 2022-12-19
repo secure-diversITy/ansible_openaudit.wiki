@@ -1,11 +1,17 @@
-## Installation
+## Install
 
 `ansible-galaxy collection install git+https://github.com/secure-diversITy/ansible_openaudit [-p <collection-path>]`
 
-### Uninstallation
+### Uninstall
 
 `rm -rf <collection-path>/ansible_collections/sedi/openaudit/`
 
+### Upgrade
+
+Follow the above steps to upgrade:
+
+1. Uninstall
+2. Install
 
 ## Module configuration
 
