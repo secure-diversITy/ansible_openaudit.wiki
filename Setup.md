@@ -1,3 +1,7 @@
+## Installation
+
+`ansible-galaxy collection install git+https://github.com/secure-diversITy/ansible_openaudit [-p <collection-path>]`
+
 ## Module configuration
 
 It is recommended to encrypt your credentials for accessing the Open-AudIT API. <br/>
