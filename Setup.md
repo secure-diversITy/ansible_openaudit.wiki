@@ -1,4 +1,8 @@
+# Setup
+
 ## Install
+
+Currently it is not possible to install this collection directly from ansible galaxy as the required namespace is [missing](https://github.com/ansible/galaxy/issues/3063). But the following works great as well until then:
 
 For installing into your **default** ansible collections path:
 
@@ -8,12 +12,12 @@ If you want to install in a **different** collections path (must be enabled in y
 
 `ansible-galaxy collection install git+https://github.com/secure-diversITy/ansible_openaudit [-p <collection-path>]`
 
-### Uninstall
+## Uninstall
 
 1. `rm -rf <collection-path>/ansible_collections/sedi/openaudit/` <br/>(e.g. on linux `<collection-path>` is `~/.ansible/collections`). <br/>If you specified a non-standard path in the installation step choose that path, obviously.
 1. remove `sedi.openaudit.inventory` from the `[inventory]` stanza of your ansible.cfg
 
-### Upgrade
+## Upgrade
 
 Option a:
 
@@ -24,7 +28,7 @@ Option b:
 1. Follow topic "Uninstall" _(but skip step-2, i.e skip the ansible.cfg removal)_
 1. Follow topic "Install"
 
-## Open-AudIT configuration
+# Open-AudIT configuration
 
 1. Create a specific API user account (`Users -> Create User`)
 1. Ensure you set proper permissions:
@@ -40,7 +44,7 @@ Option b:
 
 You need these created credentials for the next steps in "Module configuration"
 
-## Module configuration
+# Module configuration
 
 ### Dynamic Inventory
 
