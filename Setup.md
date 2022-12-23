@@ -15,16 +15,14 @@ If you want to install in a **different** collections path (must be enabled in y
 
 ### Upgrade
 
-Follow the above steps to upgrade:
-
 Option a:
 
 1. force install with `ansible-galaxy collection install --force-with-deps`
 
 Option b:
 
-1. Uninstall _(but skip step-2, i.e skip the ansible.cfg removal)_
-1. Install
+1. Follow topic "Uninstall" _(but skip step-2, i.e skip the ansible.cfg removal)_
+1. Follow topic "Install"
 
 ## Open-AudIT configuration
 
