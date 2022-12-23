@@ -12,11 +12,14 @@ the following options are mandatory for a task:
 |`api_protocol`| how the API can be accessed, can be `http or https` only|
 |`username`| api username (pls add use a vault, see above) |
 |`password`| api password (pls add use a vault, see above) |
-|`device`|ansible type: list. at the moment the only supported option is device here, might get extended to other collections (locations, orgs, etc)|
+|`collection`|at the moment the only supported option is `devices` here, might get extended to other collections (locations, orgs, etc)|
+|`attributes`|ansible type = list. Content depends on the defined collection.|
 
-### Option: device
+### collection = devices
 
-The following describes possible options for the type: `device`. All mentioned options are mandatory.
+The following describes possible options for the collection: `devices` beyond the option `attributes`.
+
+All mentioned options are mandatory.
 
 |option|description|
 |--|--|
@@ -46,7 +49,8 @@ The following describes possible options for the type: `device`. All mentioned o
         username: "{{ vault_api_server_user }}"
         password: "{{ vault_api_server_password }}"
         validate_certs: false
-        device:
+        collection: devices
+        attributes:
             - fqdn: "{{ inventory_hostname }}"
               fields:
                 "my field definition in OA (yes exactly as shown as in name)": 9.9.9.9
