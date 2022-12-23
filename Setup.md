@@ -1,5 +1,3 @@
-# Setup
-
 ## Install
 
 Currently it is not possible to install this collection directly from ansible galaxy as the required namespace is [missing](https://github.com/ansible/galaxy/issues/3063). But the following works great as well until then:
