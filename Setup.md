@@ -32,7 +32,7 @@ Follow the above steps to upgrade:
            * `user`: when using the dynamic inventory **only**
            * `org_admin`: if you want to use the action plugin (e.g. add, update a device etc)
     * **Organisations** (checkbox list):<br/>
-      Grant permission to all orgs this account should have access to. Note: selecting a parent will automatically provide access to its children (although it won't be indicated here).
+      Grant permission to all orgs this account should has access to. Note: selecting a parent will automatically provide access to its children (although it won't be indicated here).
 
 You need these created credentials for the next steps in "Module configuration"
 
