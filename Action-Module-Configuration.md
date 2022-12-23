@@ -27,6 +27,7 @@ The following describes possible options for the type: `device`. All mentioned o
 1. "Name": above option name has to be 100% identical (when using special chars they must be quoted)
 1. "Organisation": a field is only available for devices belonging to the same org
 1. "Group": device must be part of the group where this field belongs to (not 100% about that one though)
+1. "Type": if it is set to a list you can set the here defined values only
 
 ## Example
 
