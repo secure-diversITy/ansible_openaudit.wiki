@@ -43,7 +43,7 @@ All mentioned options are mandatory.
   tasks:
     - name: "Update device attributes"
       connection: local
-      sedi.openaudit.update:
+      sedi.openaudit.set:
         api_server: openaudit.myserver.com
         api_protocol: https
         username: "{{ vault_api_server_user }}"
