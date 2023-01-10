@@ -1,6 +1,21 @@
 ## Install
 
-Currently it is not possible to install this collection directly from ansible galaxy as the required namespace is [missing](https://github.com/ansible/galaxy/issues/3063). But the following works great as well until then:
+### Galaxy
+
+Installing directly from ansible galaxy is likely the easiest way and recommended.
+
+For installing into your **default** ansible collections path:
+
+`ansible-galaxy collection install sedi.openaudit`
+
+If you want to install in a **different** collections path (must be enabled in your ansible.cfg):
+
+`ansible-galaxy collection install sedi.openaudit [-p <collection-path>]`
+
+
+### Git
+
+If you cannot or do not want to install from Ansible Galaxy you can always use the git way as well.
 
 For installing into your **default** ansible collections path:
 
