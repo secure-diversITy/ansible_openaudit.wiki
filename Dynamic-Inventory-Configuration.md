@@ -15,6 +15,7 @@ Example inventory file ( e.g. named: `inventory.openaudit.yaml`):
 plugin: sedi.openaudit.inventory
 oa_api_server: openaudit.myserver.com
 oa_api_proto: https
+verify_certs: False
 oa_username: !vault |
           $ANSIBLE_VAULT;1.1;AES256
           37613130323132393165303666656339343436666437383165653333643466636537633830656236
