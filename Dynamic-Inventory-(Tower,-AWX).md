@@ -95,7 +95,7 @@ Check [Variables](Variables) for details regarding the meaning of `oa_fieldsTran
 
 # AWX/Tower
 
-Summary:
+**Summary:**
 
 1. Add a _Credential Type_
 1. Add a _Credential_ for that new credential type
