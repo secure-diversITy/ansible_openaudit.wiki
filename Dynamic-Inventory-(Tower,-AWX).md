@@ -12,7 +12,7 @@ To see all available options and their meaning:
 
 `ansible-doc -t inventory sedi.openaudit.inventory`
 
-# Git repo / AWX project
+# Git repo
 
 Example structure of a git repository supporting dynamic inventory with AWX/Tower:
 
@@ -92,3 +92,70 @@ compose:
 ~~~
 
 Check [Variables](Variables) for details regarding the meaning of `oa_fieldsTranslate` and the plugin documentation for the rest.
+
+# AWX/Tower
+
+Summary:
+
+1. Add a _Credential Type_
+1. Add a _Credential_ for that new credential type
+1. Add a _Project_
+1. Add an _Inventory_ & Sync
+1. Add a _Template_
+
+**Important note:** Make sure your AWX/Tower installation uses Python 3 or select the proper ANSIBLE ENVIRONMENT
+
+### Add a _Credential Type_
+
+This is required to be able to access the Open-AudIT api at all. We make use of OS environment variables here because Ansible Vault (even inline) won't work here (restriction to AWX/Tower only). This is not a security risk as long as the "Execution Environment" can be considered as safe/inaccessible by others (as AWX/Towers uses containers this is usually the case).
+
+#### Input configuration
+
+```yaml
+fields:
+  - id: awx_oa_username
+    type: string
+    label: API username
+  - id: awx_oa_password
+    type: string
+    label: API Password
+    secret: true
+required:
+  - awx_oa_username
+  - awx_oa_password
+```
+
+#### Injector configuration
+
+```yaml
+env:
+  OA_PASSWORD: '{{ awx_oa_password }}'
+  OA_USERNAME: '{{ awx_oa_username }}'
+```
+
+### Add a _Credential_
+
+- Name: e.g `openaudit-api-credential`
+- Credential Type: `<your above created type>`
+- Type Details: `<fill in the credentials needed to access the API>`
+
+### Add a _Project_
+
+Note: You might need to create an access token first if the git repository is not public.
+
+- point to your created Git repo (see above)
+- optional but recommended: check `Update Revision on Launch` to keep this repo up2date or add a schedule
+
+### Add an _Inventory_
+
+- Sources: `Sourced from project`
+- Credential: `<select the new created api credential>`
+- Project: `<select the new created (git) project>`
+- Inventory file: `<type in the dynamic openaudit inventory filename>` (including path if in a sub directory)
+- optional but recommended: check `Update on Launch` to keep this repo up2date or add a schedule
+
+Now: After saving click "Sync" and check the output. You might wanna set `Verbosity = Debug` to see the whole progress for any errors.
+
+### Add a _Template_
+
+Now you can put all together and add a new template which makes use of all the above.
