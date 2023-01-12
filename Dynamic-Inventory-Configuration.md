@@ -56,9 +56,9 @@ Check [Variables](Variables) for details regarding the meaning of `oa_fieldsTran
 
 # Ansible configuration
 
-add this module to your ansible.cfg
+update your ansible.cfg:
 
 ~~~
 [inventory]
-enable_plugins = sedi.openaudit.inventory
+enable_plugins = sedi.openaudit.inventory, auto
 ~~~
