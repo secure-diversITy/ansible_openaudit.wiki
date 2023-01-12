@@ -1,6 +1,6 @@
 # Dynamic Inventory in AWX/Tower
 
-While it is recommended to encrypt your credentials for accessing the Open-AudIT API when using classic Ansible this is not possible when using AWX / Tower (at least I found no way to).
+While it is recommended to encrypt your credentials for accessing the Open-AudIT API when using "pure" Ansible this is not possible when using AWX / Tower (at least I found no way to).
 
 No worries, using a dynamic inventory AWX/Tower is still possible but the credentials will be stored in AWX/Tower instead.
 
