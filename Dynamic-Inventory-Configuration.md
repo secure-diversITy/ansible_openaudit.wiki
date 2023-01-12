@@ -1,5 +1,16 @@
 # Dynamic Inventory
 
+The main advantage of using a dynamic inventory is you can totally or partially get rid of static host files. This plugin connects to your Open-AudIT instance and collects all hostnames + any other information you have stored with that host, saving them as Ansible host variables.
+
+This plugin can be used directly in classic Ansible (i.e. on the CLI) or within [AWX](https://www.ansible.com/community/awx-project) / Redhat [Automation Controller](https://www.ansible.com/products/controller) (formerly Ansible Tower).
+
+The inventory plugin accepts and parses files when ending in:
+
+- `openaudit.yaml`
+- `openaudit.yml`
+- `oa.yaml`
+- `oa.yml`
+
 It is recommended to encrypt your credentials for accessing the Open-AudIT API. <br/>
 Due to the nature of how Ansible works this can be done inline only (i.e. not a full encrypted vault file).
 
@@ -7,7 +18,6 @@ Example:
 
 1. `ansible-vault encrypt_string 'this-is-my-username' --name oa_username --ask-vault-pass`
 1. `ansible-vault encrypt_string 'this-is-my-password' --name oa_password --ask-vault-pass`
-
 
 Example inventory file ( e.g. named: `inventory.openaudit.yaml`):
 
@@ -53,6 +63,12 @@ compose:
 ~~~
 
 Check [Variables](Variables) for details regarding the meaning of `oa_fieldsTranslate` and the module documentation for the rest.
+
+## Plugin documentation
+
+To see all available options and their meaning:
+
+`ansible-doc -t inventory sedi.openaudit.inventory`
 
 # Ansible configuration
 
