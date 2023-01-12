@@ -14,7 +14,7 @@ The inventory plugin accepts and parses files when ending in:
 
 ### Configure pure Ansible / CLI
 
-Go on [here](Dynamic-Inventory-CLI)
+Go on [here](Dynamic-Inventory-(pure-CLI))
 
 ### Configure AWX/Tower/Automation Controller
 
