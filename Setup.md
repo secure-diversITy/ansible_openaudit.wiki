@@ -1,5 +1,9 @@
 ## Install
 
+The whole installation part is needed only when using pure Ansible and can be **skipped** when using AWX/Tower/RedHat Automation Controller.
+
+If you plan to use AWX/Tower/RedHat Automation Controller go on with "Open-AudIT configuration".
+
 ### Galaxy
 
 Installing directly from ansible galaxy is likely the easiest way and recommended.
