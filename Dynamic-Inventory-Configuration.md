@@ -62,7 +62,7 @@ compose:
 
 ~~~
 
-Check [Variables](Variables) for details regarding the meaning of `oa_fieldsTranslate` and the module documentation for the rest.
+Check [Variables](Variables) for details regarding the meaning of `oa_fieldsTranslate` and the plugin documentation for the rest.
 
 ## Plugin documentation
 
