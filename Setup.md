@@ -61,7 +61,7 @@ You need these created credentials for the next steps in "Module configuration"
 
 ### Dynamic Inventory
 
-See [Dynamic Inventory Configuration](Dynamic-Inventory-Configuration)
+See [Dynamic Inventory Configuration](Dynamic-Inventory)
 
 ### Action Module
 
