@@ -18,5 +18,5 @@ Go on [here](Dynamic-Inventory-(pure-CLI))
 
 ### Configure AWX/Tower/Automation Controller
 
-Go on [here](Dynamic-Inventory-(Tower-AWX))
+Go on [here](Dynamic-Inventory-(Tower,-AWX))
 
