@@ -72,7 +72,7 @@ See the playbook [example](Action-Module-Configuration#example) how these could 
 
 ## Special / Magic
 
-Sometimes you might need/want to have just 1 single field which holds all your variables in once. Here comes a special "magic" variable into play: `free_form_vars`. The format is slightly different from the above ones as there is no need to add `;;` which marks the beginning of variable definitions (unlike in the Classic or location based variables where you need that).
+Sometimes you might need/want to have just 1 single field which holds all your variables in once. Here comes a special "magic" variable into play: `free_form_vars`. The format is slightly different from the [Group-Variables](Group-Variables) ones as there is no need to add `;;` which marks the beginning of variable definitions (which is needed in the Classic or location based group variables).
 
 |Variable Name|Meaning|Example value|
 |--|--|--|
