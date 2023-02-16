@@ -1,7 +1,7 @@
 # Index
 
 * Guide: [Installation/First time setup](Setup)
-* Collection [Maintenance](Maintenance)
+* Collection [Maintenance](Maintenance) (Upgrade, uninstall, re-install)
 * Documentation:
   * [Host variables](Host-Variables)
     * [Auto-mapped Open-AudIT Variables](Auto-mapped-Open-AudIT-Variables)
