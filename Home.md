@@ -4,6 +4,6 @@
 * Collection [Maintenance](Maintenance)
 * Documentation:
   * [Host variables](Host-Variables)
+    * [Auto-mapped Open-AudIT Variables](Auto-mapped-Open-AudIT-Variables)
   * [Group variables](Group-Variables)
-  * [Variables](Variables)
   * [Variable inheritance](Variable-inheritance)
