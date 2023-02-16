@@ -12,7 +12,7 @@ To see all available options and their meaning:
 
 `ansible-doc -t inventory sedi.openaudit.inventory`
 
-or as a human friendly website [here](https://secure-diversity.github.io/openaudit/collections/sedi/openaudit/inventory_inventory.html#ansible-collections-sedi-openaudit-inventory-inventory)
+or as a human friendly Ansible-like website [here](https://secure-diversity.github.io/openaudit/collections/sedi/openaudit/inventory_inventory.html#ansible-collections-sedi-openaudit-inventory-inventory)
 
 
 # Git repo
