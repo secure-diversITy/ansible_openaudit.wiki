@@ -6,6 +6,9 @@ To see all available options and their meaning:
 
 `ansible-doc -t inventory sedi.openaudit.inventory`
 
+or as a human friendly Ansible-like website [here](https://secure-diversity.github.io/openaudit/collections/sedi/openaudit/inventory_inventory.html#ansible-collections-sedi-openaudit-inventory-inventory)
+
+
 ## Setup your inventory file
 
 It is recommended to encrypt your credentials for accessing the Open-AudIT API. <br/>
@@ -59,7 +62,7 @@ compose:
 
 ~~~
 
-Check [Host Variables](Host-Variables) for details regarding the meaning of `oa_fieldsTranslate` and the plugin documentation for the rest.
+Check [Host Variables](Host-Variables) for details regarding the meaning of `oa_fieldsTranslate` and the [plugin documentation](https://secure-diversity.github.io/openaudit/collections/sedi/openaudit/inventory_inventory.html#ansible-collections-sedi-openaudit-inventory-inventory) for the rest.
 
 The above example shows 2 parts of the constructed plugin which can be used: `compose` and `keyed_groups`. Using these might be contra-productive when working with a dynamic inventory and so might not what you want. Before setting these consider to check out [Group-Variables](Group-Variables) first!
 
