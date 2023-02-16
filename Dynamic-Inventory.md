@@ -12,6 +12,8 @@ The inventory plugin accepts and parses files when ending in:
 - `oa.yaml`
 - `oa.yml`
 
+`sedi.openaudit.inventory` is also available as Ansible-like documentation: [here](https://secure-diversity.github.io/openaudit/collections/sedi/openaudit/inventory_inventory.html#ansible-collections-sedi-openaudit-inventory-inventory)
+
 ### Configure pure Ansible / CLI
 
 Go on [here](Dynamic-Inventory-(pure-CLI))
