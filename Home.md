@@ -7,3 +7,5 @@
     * [Auto-mapped Open-AudIT Variables](Auto-mapped-Open-AudIT-Variables)
   * [Group variables](Group-Variables)
   * [Variable inheritance](Variable-inheritance)
+
+* Ansible-like documentation: [here](https://secure-diversity.github.io/openaudit)
