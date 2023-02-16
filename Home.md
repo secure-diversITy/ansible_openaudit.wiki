@@ -1,8 +1,8 @@
 # Index
 
-* Guide: [Installation/First time setup](Setup)
+* Installation: [3 steps starting/installation guide](Setup)
 * Collection [Maintenance](Maintenance) (Upgrade, uninstall, re-install)
-* Documentation:
+* All about fields and variables:
   * [Host variables](Host-Variables)
     * [Auto-mapped Open-AudIT Variables](Auto-mapped-Open-AudIT-Variables)
   * [Group variables](Group-Variables)
