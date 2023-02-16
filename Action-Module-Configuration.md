@@ -2,9 +2,9 @@
 
 It is highly recommended to store the previously created API credentials in an Ansible [Vault](https://docs.ansible.com/ansible/latest/vault_guide/index.html) and then using the vault variable(s) in your tasks.
 
-## Options
+## sedi.openaudit.set
 
-the following options are mandatory for a task:
+the following options are mandatory for a `sedi.openaudit.set` task:
 
 |option|description|
 |--|--|
@@ -24,13 +24,14 @@ All mentioned options are mandatory.
 |option|description|
 |--|--|
 |fqdn| The FQDN matching the FQDN field in Open-AudIT |
-|fields|ansible type: dict. Any (really any) field name(!) which is available* for a device|
+|fields|ansible type: dict. Any (really any) field name which is available* for a device|
 
-`*` if you have an issue with custom fields not getting updated check the custom field:
-1. "Name": above option name has to be 100% identical (when using special chars they must be quoted)
+`*` if you have an issue with fields not getting updated check the custom field:
+1. "ID": ensure you have a proper mapping in your [inventory file](Fields-and-Variables#custom-fields-fields---create)
 1. "Organisation": a field is only available for devices belonging to the same org
 1. "Group": device must be part of the group where this field belongs to (not 100% about that one though)
 1. "Type": if it is set to a list you can set the here defined values only
+1. When not using a custom field but an internal Open-AudIT one check that you have not a typo anywhere and that the prefix is set [correctly](https://github.com/secure-diversITy/ansible_openaudit/wiki/Fields-and-Variables#open-audit-fields--objects)
 
 ## Example
 
@@ -53,10 +54,20 @@ All mentioned options are mandatory.
         attributes:
             - fqdn: "{{ inventory_hostname }}"
               fields:
-                "my field definition in OA (yes exactly as shown as in name)": 9.9.9.9
-                "ansible-var: network_configuration": 'false'
-                "ansible-var: kiosk_base_url": "http://localhost:9800"
-                org_id: 1
-                manufacturer: "My custom Vendor"
-                status: production
+                # internal Open-AudIT fields/objects
+                oa.org_id: 2
+                oa.oae_manage: n
+                oa.owner: sedi
+                oa.class: server
+                oa.type: computer
+                oa.manufacturer: "Gigabyte"
+                oa.status: staging
+                # custom fields:
+                foo: 7
+                myvar_for_ansible: 13
+                my_other_var: 21
+                network_configuration: 'true'
+                my_other_custom_field: "{{ another_var }}"
+                # set e.g. the following to get all valid internal OA fields
+                #oa.invalidfield: foo
 ~~~
