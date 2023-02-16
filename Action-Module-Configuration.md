@@ -2,6 +2,8 @@
 
 It is highly recommended to store the previously created API credentials in an Ansible [Vault](https://docs.ansible.com/ansible/latest/vault_guide/index.html) and then using the vault variable(s) in your tasks.
 
+`sedi.openaudit.set` is also available as Ansible-like documentation: [here](https://secure-diversity.github.io/openaudit/collections/sedi/openaudit/set_module.html#ansible-collections-sedi-openaudit-set-module)
+
 ## sedi.openaudit.set
 
 the following options are mandatory for a `sedi.openaudit.set` task:
