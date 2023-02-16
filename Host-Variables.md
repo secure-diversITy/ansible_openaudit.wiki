@@ -11,6 +11,8 @@ This page describes Ansible _host_ (i.e. Open-AudIT _device_) variables only. Fo
 
 For automatically mapped internal Open-AudIT fields see [Auto-mapped Open-AudIT Variables](Auto-mapped-Open-AudIT-Variables).
 
+For an Ansible-like documentation see of `sedi.openaudit.set` [here](https://secure-diversity.github.io/openaudit/collections/sedi/openaudit/set_module.html#ansible-collections-sedi-openaudit-set-module)
+
 
 ## Custom fields (Fields -> Create)
 
