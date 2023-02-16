@@ -9,6 +9,9 @@ Note: `sedi.openaudit.set` manages atm only the `devices` [collection](https://c
 
 This page describes Ansible _host_ (i.e. Open-AudIT _device_) variables only. For group variables check out [Group variables](Group-Variables).
 
+For automatically mapped internal Open-AudIT fields see [Auto-mapped Open-AudIT Variables](Auto-mapped-Open-AudIT-Variables).
+
+
 ## Custom fields (Fields -> Create)
 
 |||
