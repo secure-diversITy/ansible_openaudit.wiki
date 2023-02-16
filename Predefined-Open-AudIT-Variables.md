@@ -2,9 +2,9 @@
 
 ## Requirements
 
-This inventory plugin creates hosts and all stuff around (group mappings, variables) based on `cmdb_fqdn`. 
+The inventory plugin creates hosts and all stuff around (group mappings, variables) based on the Open-AudIT field `oa.fqdn`. 
 
-**So this field (`Manage -> Devices -> Device details -> field: FQDN`) must be set for every device in Open-AudIT.**
+**So this field (`Manage -> Devices -> Device details -> field: FQDN`) must be set (and be unique) for every device in Open-AudIT.**
 
 ## Variables
 
@@ -14,14 +14,14 @@ The following lists all directly available variables fetched from Open-AudIT.
 
 |Variable Name|Meaning|Example value|
 |--|--|--|
-|`cmdb_oa_id`|Unique device id (`Manage -> Devices -> Device details -> digit from URL`)|`213`|
-|`cmdb_fqdn`|The FQDN of that device (`Manage -> Devices -> Device details -> field: FQDN`).<br/>Used by the inventory plugin to create hosts entries so it must exist in your Open-AudIT device config. <br/>Becomes `ansible_host` if not overwritten by e.g. `compose` or a custom field|`myhost.somewhere.com`|
-|`cmdb_org`|Organisation Name (`Manage -> Orgs`) that device belongs to|`My awesome company`|
-|`cmdb_org_id`|Organisation unique ID (`Manage -> Orgs -> Org details -> field: ID`) that device belongs to|`11`|
-|`cmdb_location_id`|The unique location id (`Manage -> Locations -> Location details -> field: ID`) that device belongs to|`3`|
-|`cmdb_ip`|Main IP of that device (`Manage -> Devices -> Device details -> field: IP`)|`9.9.9.9`|
-|`cmdb_manufacturer`|Manufacturer Name of that device (`Manage -> Devices -> Device details -> field: Manufacturer`)|`DELL`|
-|`cmdb_status`|The defined status of that device (`Manage -> Devices -> Device details -> field: Status`)|`Production`|
+|`oa.id`|Unique device id (`Manage -> Devices -> Device details -> digit from URL`)|`213`|
+|`oa.fqdn`|The FQDN of that device (`Manage -> Devices -> Device details -> field: FQDN`).<br/>Used by the inventory plugin to create hosts entries so it must exist in your Open-AudIT device config. <br/>Becomes `ansible_host` if not overwritten by e.g. `compose` or a custom field|`myhost.somewhere.com`|
+|`oa.org`|Organisation Name (`Manage -> Orgs`) that device belongs to|`My awesome company`|
+|`oa.org_id`|Organisation unique ID (`Manage -> Orgs -> Org details -> field: ID`) that device belongs to|`11`|
+|`oa.location_id`|The unique location id (`Manage -> Locations -> Location details -> field: ID`) that device belongs to|`3`|
+|`oa.ip`|Main IP of that device (`Manage -> Devices -> Device details -> field: IP`)|`9.9.9.9`|
+|`oa.manufacturer`|Manufacturer Name of that device (`Manage -> Devices -> Device details -> field: Manufacturer`)|`DELL`|
+|`oa.status`|The defined status of that device (`Manage -> Devices -> Device details -> field: Status`)|`Production`|
 
 ### Location
 
@@ -29,8 +29,8 @@ The following lists all directly available variables fetched from Open-AudIT.
 
 |Variable Name|Meaning|Example value|
 |--|--|--|
-|`cmdb_location`|The location name (`Manage -> Locations -> Location details -> field: Name`)|`Munich`|
-|`cmdb_location_vars`*|Location/Group variables (`Manage -> Locations -> Location details -> field: Suite`).<br/>A semicolon separated list of `key=value` pairs which will be automatically translated to `<ansible-variable-name>:<value>`.|`foo=bar;cow=moo;and=so_on`|
+|`oa.location`|The location name (`Manage -> Locations -> Location details -> field: Name`)|`Munich`|
+|`oa.location_vars`*|Location/Group variables (`Manage -> Locations -> Location details -> field: Suite`).<br/>A semicolon separated list of `key=value` pairs which will be automatically translated to `<ansible-variable-name>:<value>`.|`foo=bar;cow=moo;and=so_on`|
 
 [*] _The idea of this one is to be able to use / define group variables directly in Open-AudIT. The groups in Open-AudIT are SQL queries and so nothing an inexperienced user will use actually. So the only option which makes sense (afaik) is to use a field in the organisation or location. The orgs do not fit from the logically point of view and there is only 1 field (description) available so this plugins makes use of the most useless (imho) location field I could think of: "Suite". You just add in this line semicolon separated all those key=value definitions you want and this plugin will translate them accordingly and (ofc) making them available to all hosts part of that location. Always keep an eye on the [variable inheritance](Variable-inheritance) though ;)_
 
@@ -46,7 +46,7 @@ Usually (and this is the recommended approach) you will create a custom field in
 
 ~~~
 oa_fieldsTranslate:
-    cmdb_foo: 7
+    foo: 7
     myvar_for_ansible: 13
     my_other_var: 21
 ~~~
