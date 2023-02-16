@@ -91,7 +91,11 @@ compose:
 
 ~~~
 
-Check [Variables](Variables) for details regarding the meaning of `oa_fieldsTranslate` and the plugin documentation for the rest.
+Check [Host Variables](Host-Variables) for details regarding the meaning of `oa_fieldsTranslate` and the plugin documentation for the rest.
+
+The above example shows 2 parts of the constructed plugin which can be used: `compose` and `keyed_groups`. Using these might be contra-productive when working with a dynamic inventory and so might not what you want. Before setting these consider to check out [Group-Variables](Group-Variables) first!
+
+If you still have the need read on about their syntax [here](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/constructed_inventory.html).
 
 # AWX/Tower
 
