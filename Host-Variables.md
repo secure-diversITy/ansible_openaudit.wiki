@@ -68,3 +68,14 @@ Two ways to achieve this can be used:
 2. (only if 1 does not work for you) In Open-AudIT open the browsers developer console (network tab). change the value of interest and check the payload of the post. You will find there "meta" -> "received data" -> "attributes" `{<fieldname> : <value>}`. Important is that all these internal Open-AudIT fields (i.e. not custom field) must be prefixed with `oa.`. so `status` becomes `oa.status` etc. Following the recommended step 1 above will show them correctly already so its always recommended to do it that way (besides its much easier).
 
 See the playbook [example](Action-Module-Configuration#example) how these could then be changed by `sedi.openaudit.set`.
+
+
+## Special / Magic
+
+Sometimes you might need/want to have just 1 single field which holds all your variables in once. Here comes a special "magic" variable into play: `free_form_vars`. The format is slightly different from the above ones as there is no need to add `;;` which marks the beginning of variable definitions (unlike in the Classic or location based variables where you need that).
+
+|Variable Name|Meaning|Example value|
+|--|--|--|
+|`free_form_vars`|A magic custom field which you need to create once in Open-AudIT and in the inventory mapping. It can hold all `key=value` pairs (semicolon separated) you like in 1 line.<br/>`free_form_vars` is not activated automatically, it must be added to `oa_fieldsTranslate` if you want to make use of it|`foo=bar;cow=moo;and=so_on`|
+
+Final note: `free_form_vars` is a very special one. You might better avoid using it as it can become messy when it grows but well, it's here if you need it ;) It is usually **always** better using single custom fields instead of this one.
